@@ -17,6 +17,10 @@ Requests -- The clients event handler.
 User-- The bots user object, Refer to user type.
 
 Connection -- the bots gateway
+
+Start -- Starts the bot.
+
+Stop-- Stops and bot and invokes the onstop event.
 ```
 
 # `Signal`
