@@ -67,7 +67,7 @@ builder:setTTS(true)
 ## `setFlags`
 
 ```lua
-builder:setFlags(MessageFlags.Ephemeral)
+builder:setFlags(Enum.MessageFlags)
 -- Sets message flags, such as ephemeral or others defined in MessageFlags enumerator.
 ```
 
